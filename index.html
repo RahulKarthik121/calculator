@@ -2,7 +2,53 @@
 <html>
 <head>
     <title>JavaScript Calculator</title>
+
+    <style>
+        body {
+            background-color: #eef2f7;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        input, select {
+            padding: 10px;
+            width: 150px;
+            font-size: 16px;
+            margin: 5px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px 25px;
+            font-size: 16px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 5px;
+            background-color: #27ae60;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #219150;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
 </head>
+
 <body>
 
 <h2>JavaScript Calculator</h2>
@@ -17,6 +63,8 @@
 </select>
 
 <input type="number" id="num2" placeholder="Enter number">
+
+<br>
 
 <button onclick="calculate()">Calculate</button>
 
